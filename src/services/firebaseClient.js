@@ -1,11 +1,11 @@
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
-  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || 'AIzaSyDXWT6wVbUdeLV9Wg6QrpOeSwEjOwF236c',
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || 'login-77d69.firebaseapp.com',
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || 'login-77d69',
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || 'login-77d69.firebasestorage.app',
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || '356195634840',
+  appId: import.meta.env.VITE_FIREBASE_APP_ID || '1:356195634840:web:9a1a5eda0464c2b0f80aed',
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID || 'G-C7S9N9P73E',
 };
 
 export function isFirebaseClientConfigured() {
